@@ -4,6 +4,10 @@ This is where all of my Python scripts, files, and projects are stored.
 
 The `main` branch stores all the code, basic information, projects, and commits of Basics-In-Python and remains the default to this day.
 
+If there are any other branches present, it is either a new implementation, pull request, or a reconstruction for the repository.
+
+New files will be added. The repository will be repurposed for testing out new programs and sharing beginner files. If you want to use the main programs, all of them will be located in `Python-Projects`.
+
 ## Separation between Basics-In-Python and Python-Projects
 
 If you are referring to `Python-Projects`, it is mainly because it separates the files here to make them their own dedicated projects. Each project will be its own program. This is to distribute my code to users and make the projects much better. 
