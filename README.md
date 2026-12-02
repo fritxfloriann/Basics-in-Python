@@ -2,7 +2,7 @@
 
 This repository will be discontinued, and new features, updates, and implementations will no longer be added. This repository will be dormant as the focus has shifted to `Python-Projects`. This repository serves as a learning curve and the source material for most of my notable projects. For its final commits, I restructured and organized the files and folders in order for the user to navigate easily. Even if the repository is unused, the core projects will still be an inspiration for future projects coming ahead.
 
-Some new files will be added. Despite the lack of maintenance and activity in `Basics-In-Python`, new files and folders will be added if they fit new topics about Python. If you want to use the main programs, all of them will be located in `Python-Projects`.
+New files will be added. Despite the lack of maintenance and activity in `Basics-In-Python`, new files and folders will be added if they fit new topics about Python. If you want to use the main programs, all of them will be located in `Python-Projects`.
 
 ## Welcome to Basics-In-Python
 
