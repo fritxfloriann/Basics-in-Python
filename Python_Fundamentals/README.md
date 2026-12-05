@@ -22,4 +22,4 @@ Files in this folder cover core Python fundamentals in my own way, including:
 
 - *Error Handling*
 
-Those are the core fundamentals that is present in this repository. If there is ones missing, that means it hasn't been implemented at the time before discontinuation.
+Those are the core fundamentals that is present in this repository.
